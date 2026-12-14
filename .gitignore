@@ -1,0 +1,7 @@
+# takes are large (a 60-s ambiX take is ~127 MB, above GitHub's 100 MB file limit)
+recordings/*.wav
+.DS_Store
+tools/gen_*.genexpr
+__pycache__/
+~$*
+*.docx
